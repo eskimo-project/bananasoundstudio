@@ -203,6 +203,12 @@ const filmography = [
   "The Influencer (2026)",
   "00:00 Midnight Incense (2026)",
   "DEATH WHISPERER : Saing Khao Khwang (2026)",
+  "Her in Frame (2026)",
+  "The Resident (2026)",
+  "Tunnel 26: The Curse Beneath the Mountain (2026)",
+  "Overacting (2026)",
+  "Pha Jaan: Deathbound (2026)",
+  "Empress of Flames (2026)",
 ];
 
 const labelHighlights = [
