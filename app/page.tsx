@@ -431,6 +431,12 @@ const filmographyDirectLinks: Record<string, string> = {
   "Bangkok Breaking (2024)": "https://www.youtube.com/watch?v=ObLf5KH465A",
   "Don't Come Home (2024)": "https://www.youtube.com/watch?v=z6mVoeKgN7M",
   "The Guardian (2025)": "https://www.facebook.com/KasroThaiMaster/videos/1657796461598038",
+  "Her in Frame (2026)": "https://www.youtube.com/watch?v=fp3DWGXeTjQ",
+  "The Resident (2026)": "https://www.youtube.com/watch?v=X88_LineiZo",
+  "Tunnel 26: The Curse Beneath the Mountain (2026)": "https://www.youtube.com/watch?v=xkPNWDu1gRU",
+  "Overacting (2026)": "https://www.youtube.com/watch?v=a28p9c4zTdI",
+  "Pha Jaan: Deathbound (2026)": "https://www.youtube.com/watch?v=cEe3OqWA070",
+  "Empress of Flames (2026)": "https://www.youtube.com/watch?v=dm-nBhNvu1U",
 };
 
 const filmographyUrl = (title: string) =>
