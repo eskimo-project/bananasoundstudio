@@ -55,3 +55,6 @@ html[data-lang=th] .site-nav .desktop-nav a{padding-left:8px;padding-right:8px}h
 .featured-player-close{position:absolute;top:14px;right:14px;z-index:7;width:44px;height:44px;border-radius:999px;border:1px solid #ffffff59;background:#000000a6;color:#fff;font-size:28px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .featured-player-close:hover,.featured-player-close:focus-visible{background:#fff;color:#111;outline:none}
 .featured-slide.is-playing .featured-content,.featured-slide.is-playing .featured-poster{visibility:hidden}
+/* nav: keep 11 items (incl. Hello Artist) on one row on desktop */
+@media (min-width:981px){.site-nav{gap:16px}.site-nav .desktop-nav{flex-wrap:nowrap;gap:0}.site-nav .desktop-nav a{white-space:nowrap;padding:9px 8px;font-size:13.5px}html[data-lang=th] .site-nav .desktop-nav a{padding-left:7px;padding-right:7px}}
+@media (min-width:981px) and (max-width:1180px){.site-nav .brand-lockup span{display:none}}
