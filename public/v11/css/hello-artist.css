@@ -1,0 +1,115 @@
+/* Hello Artist landing page (content from the Hello Artist brochure, debut edition 25 Nov 2026) */
+.ha{--ha-ink:#141414;--ha-cream:#f4f1ea;--ha-wine:#7c2240;--ha-lime:#d8ff3e;--ha-muted:#5f5b55;color:var(--ha-ink)}
+.ha section{width:min(var(--max),calc(100% - 32px));margin:0 auto;padding:72px 0}
+.ha .kicker{font-size:12px;font-weight:820;letter-spacing:.08em;text-transform:uppercase;color:var(--ha-muted);margin:0 0 14px}
+.ha h2{font-size:clamp(32px,4.6vw,56px);line-height:1.12;margin:0 0 18px;letter-spacing:-.01em}
+.ha h2 em{font-style:normal;color:var(--ha-wine)}
+.ha .lead{font-size:18px;line-height:1.75;max-width:640px;color:#2a2a2d}
+.ha p{line-height:1.7}
+.ha img{display:block;width:100%;height:100%;object-fit:cover;border-radius:8px}
+
+/* hero */
+.ha .ha-hero{padding:0;margin-top:20px}
+.ha-hero{position:relative;width:min(var(--max),calc(100% - 32px));margin:20px auto 0;border-radius:12px;overflow:hidden;background:#111;color:#fff;min-height:min(78vh,720px);display:grid}
+.ha-hero img{position:absolute;inset:0;border-radius:0;object-position:center 30%;opacity:.78}
+.ha-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 30%,#000c 100%)}
+.ha-hero .ha-hero-copy{position:relative;z-index:1;align-self:end;padding:clamp(24px,5vw,56px)}
+.ha-hero .edition{font-size:12px;font-weight:820;letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin:0 0 18px}
+.ha-hero h1{font-size:clamp(56px,11vw,140px);line-height:.88;margin:0;letter-spacing:-.03em;font-weight:950}
+.ha-hero h1 span{color:var(--ha-lime)}
+.ha-hero .by{font-size:12px;letter-spacing:.12em;font-weight:760;margin:14px 0 26px;opacity:.85}
+.ha-hero .tag{font-size:clamp(30px,4.4vw,48px);font-weight:900;line-height:1.1;margin:0 0 10px}
+.ha-hero .sub{font-size:17px;max-width:520px;margin:0 0 24px;opacity:.92}
+.ha-hero .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* audiences */
+.ha-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.ha-card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px}
+.ha-card small{display:block;font-size:11px;font-weight:820;letter-spacing:.08em;color:var(--ha-muted);margin-bottom:10px}
+.ha-card strong{display:block;font-size:20px;margin-bottom:6px}
+.ha-card p{margin:0;color:#424245}
+.ha-note{margin-top:26px;font-weight:760;font-size:18px}
+
+/* studio band */
+.ha-dark{background:var(--ha-ink);color:#fff;border-radius:12px;padding:56px clamp(22px,5vw,56px)!important;width:min(var(--max),calc(100% - 32px))!important}
+.ha-dark .kicker{color:#ffffffa6}
+.ha-dark h2 em{color:var(--ha-lime)}
+.ha-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.ha-stat strong{display:block;font-size:clamp(64px,9vw,110px);line-height:1;color:var(--ha-lime);font-weight:950}
+.ha-stat small{font-size:12px;font-weight:820;letter-spacing:.08em;opacity:.75}
+.ha-dark p{color:#ffffffd9}
+.ha-dark a{color:var(--ha-lime)}
+.ha-work{margin-top:22px;padding-top:18px;border-top:1px solid #ffffff2e}
+.ha-work b{font-size:20px}
+
+/* numbered steps */
+.ha-steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.ha-steps li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ha-steps li>span{font-size:13px;font-weight:820;color:var(--ha-wine);padding-top:4px}
+.ha-steps strong{display:block;font-size:19px;margin-bottom:4px}
+.ha-steps p{margin:0;color:#424245}
+.ha-fine{font-size:14px;color:var(--ha-muted);margin-top:18px}
+
+/* feature blocks */
+.ha-grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.ha-box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px}
+.ha-box h3{font-size:19px;margin:0 0 8px}
+.ha-box p{margin:0;color:#424245}
+.ha-callout{background:#fff2a8a6;border-radius:8px;padding:18px 20px;margin-top:18px}
+.ha-callout strong{display:block;margin-bottom:6px}
+.ha-callout p{margin:0}
+.ha-media{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.ha-media .pic{aspect-ratio:4/5;overflow:hidden;border-radius:8px}
+.ha-big{font-size:clamp(56px,8vw,96px);font-weight:950;line-height:1;color:var(--ha-wine)}
+.ha-words{font-size:clamp(40px,6vw,72px);font-weight:950;line-height:.98;letter-spacing:-.02em;margin:10px 0 22px}
+
+/* experience photos */
+.ha-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0 8px}
+.ha-photos figure{margin:0;aspect-ratio:3/4;overflow:hidden;border-radius:8px}
+.ha-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.ha-trio div span{display:block;font-size:13px;font-weight:820;color:var(--ha-wine)}
+.ha-trio strong{display:block;font-size:19px;margin:4px 0}
+.ha-trio p{margin:0;color:#424245}
+
+/* options */
+.ha-options{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.ha-options .ha-box small{display:block;font-size:11px;font-weight:820;letter-spacing:.08em;color:var(--ha-muted);margin-bottom:8px}
+.ha-options ul{margin:10px 0 0;padding-left:18px;color:#424245}
+
+/* price */
+.ha-price{background:var(--ha-cream);border-radius:12px;padding:56px clamp(22px,5vw,56px)!important;width:min(var(--max),calc(100% - 32px))!important}
+.ha-amount{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:16px 0 6px}
+.ha-amount strong{font-size:clamp(64px,10vw,120px);line-height:1;font-weight:950;letter-spacing:-.03em}
+.ha-amount span{font-size:22px;font-weight:760}
+.ha-was{font-size:18px;margin:0}
+.ha-was s{color:var(--ha-muted)}
+.ha-was b{color:var(--ha-wine);margin-left:10px}
+.ha-pay{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.ha-pay div{border-top:2px solid var(--ha-ink);padding-top:12px}
+.ha-pay small{font-weight:820;color:var(--ha-wine)}
+.ha-pay strong{display:block;font-size:30px}
+.ha-pay span{color:var(--ha-muted);font-size:14px}
+
+/* faq */
+.ha-faq{display:grid;gap:10px;margin-top:26px}
+.ha-faq details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 20px}
+.ha-faq summary{cursor:pointer;font-weight:760;font-size:17px;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.ha-faq summary::-webkit-details-marker{display:none}
+.ha-faq summary::after{content:"+";font-weight:820;color:var(--ha-wine)}
+.ha-faq details[open] summary::after{content:"–"}
+.ha-faq details p{margin:0 0 18px;color:#424245}
+.ha-faq h3{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ha-muted);margin:26px 0 4px}
+
+/* contact */
+.ha-hello{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.ha-hello .pic{aspect-ratio:4/5;overflow:hidden;border-radius:8px}
+.ha-inbox{background:var(--ha-ink);color:#fff;border-radius:8px;padding:20px 22px;margin:20px 0;font-size:17px;line-height:1.7}
+.ha-inbox small{display:block;font-size:11px;font-weight:820;letter-spacing:.08em;color:var(--ha-lime);margin-bottom:6px}
+
+@media (max-width:860px){
+  .ha section{padding:52px 0}
+  .ha-cards,.ha-options,.ha-trio{grid-template-columns:1fr}
+  .ha-split,.ha-media,.ha-hello,.ha-grid2{grid-template-columns:1fr;gap:24px}
+  .ha-photos{grid-template-columns:repeat(3,1fr);gap:6px}
+  .ha-steps li{grid-template-columns:44px 1fr}
+}
