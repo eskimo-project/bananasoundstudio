@@ -5,7 +5,6 @@
 <section class="ha-hero" aria-label="Hello Artist">
   <img src="hello-artist/hero-vocal.webp" alt="ศิลปินกำลังอัดเสียงร้องในสตูดิโอ Banana Sound Studio">
   <div class="ha-hero-copy">
-    <p class="edition">Debut edition / 25 November 2026</p>
     <h1>HELLO<br>ARTIST<span>.</span></h1>
     <p class="by">BY BANANA SOUND STUDIO</p>
     <p class="tag">เพลงแรกที่เป็นคุณ</p>
@@ -13,7 +12,15 @@
     <p class="en" style="font-size:14px;opacity:.8;margin:-10px 0 20px">This page is currently available in Thai.</p>
     <div class="hero-actions"><a class="button primary" href="#say-hello">ทักมาคุยเรื่องเพลงของคุณ</a><a class="button secondary" href="#price">ดูราคาโปรโมชัน</a></div>
   </div>
+  <figure class="ha-hero-clip">
+    <video src="hello-artist/hello-artist-clip.mp4" poster="hello-artist/hello-artist-clip-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="คลิป Hello Artist โดย Banana Sound Studio"></video>
+    <button type="button" class="ha-sound" aria-pressed="false">🔇 เปิดเสียง</button>
+  </figure>
 </section>
+<script>
+(function(){var f=document.querySelector('.ha-hero-clip');if(!f)return;var v=f.querySelector('video'),b=f.querySelector('.ha-sound');
+b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.play();}b.setAttribute('aria-pressed',String(!v.muted));b.textContent=v.muted?'🔇 เปิดเสียง':'🔊 ปิดเสียง';});})();
+</script>
 
 <section id="beginning">
   <p class="kicker">01 / The beginning — Every artist starts somewhere.</p>

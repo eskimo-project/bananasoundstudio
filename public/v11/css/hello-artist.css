@@ -14,13 +14,17 @@
 .ha-hero img{position:absolute;inset:0;border-radius:0;object-position:center 30%;opacity:.78}
 .ha-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 30%,#000c 100%)}
 .ha-hero .ha-hero-copy{position:relative;z-index:1;align-self:end;padding:clamp(24px,5vw,56px)}
-.ha-hero .edition{font-size:12px;font-weight:820;letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin:0 0 18px}
 .ha-hero h1{font-size:clamp(56px,11vw,140px);line-height:.88;margin:0;letter-spacing:-.03em;font-weight:950}
 .ha-hero h1 span{color:var(--ha-lime)}
 .ha-hero .by{font-size:12px;letter-spacing:.12em;font-weight:760;margin:14px 0 26px;opacity:.85}
 .ha-hero .tag{font-size:clamp(30px,4.4vw,48px);font-weight:900;line-height:1.1;margin:0 0 10px}
 .ha-hero .sub{font-size:17px;max-width:520px;margin:0 0 24px;opacity:.92}
 .ha-hero .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.ha-hero{grid-template-columns:1fr auto;align-items:end}
+.ha-hero .ha-hero-clip{position:relative;z-index:1;margin:clamp(24px,4vw,48px);width:clamp(220px,24vw,320px);aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 18px 50px #0009;align-self:center}
+.ha-hero .ha-hero-clip video{display:block;width:100%;height:100%;object-fit:cover}
+.ha-sound{position:absolute;right:10px;bottom:10px;border:0;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:700;background:#000a;color:#fff;cursor:pointer;backdrop-filter:blur(6px)}
+.ha-sound:hover{background:#000d}
 
 /* audiences */
 .ha-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
@@ -107,6 +111,8 @@
 .ha-inbox small{display:block;font-size:11px;font-weight:820;letter-spacing:.08em;color:var(--ha-lime);margin-bottom:6px}
 
 @media (max-width:860px){
+  .ha-hero{grid-template-columns:1fr}
+  .ha-hero .ha-hero-clip{width:min(100% - 48px,340px);margin:0 auto 32px;justify-self:center}
   .ha section{padding:52px 0}
   .ha-cards,.ha-options,.ha-trio{grid-template-columns:1fr}
   .ha-split,.ha-media,.ha-hello,.ha-grid2{grid-template-columns:1fr;gap:24px}
